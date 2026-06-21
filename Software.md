@@ -27,7 +27,7 @@
 * Alpha3D (https://www.alpha3d.io/ai-3d-model-generator/)
 * Meshy (https://www.meshy.ai/)
 
-#AI
+# AI
  * Leaderboard LLM https://arena.ai/leaderboard/text
    
 # Art
