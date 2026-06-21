@@ -1,4 +1,5 @@
 [3D Modelling](#3DModelling)
+[AI](#AI)
 [Art](#Art)
 [Audio](#Audio)
 [Batch Scripting Windows](#BatchScriptWin32)
@@ -26,6 +27,9 @@
 * Alpha3D (https://www.alpha3d.io/ai-3d-model-generator/)
 * Meshy (https://www.meshy.ai/)
 
+#AI
+ * Leaderboard LLM https://arena.ai/leaderboard/text
+   
 # Art
 * OpenGameArt https://opengameart.org/latest
 * Free sound https://freesound.org/
