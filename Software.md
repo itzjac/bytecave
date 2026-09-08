@@ -208,6 +208,7 @@
 * Epoch & Unix timestamp conversion tools https://www.epochconverter.com/
 * Random number generation https://www.pcg-random.org/paper.html
 * Heap exploitation https://raw.githubusercontent.com/cloudburst/libheap/master/heap.png
+* Cinematic Camera plugin https://www.rivetingrealms.com/Docs/Camera/Documentation#smooth-blending
 
 # Python
 * Mat plot like Matlab for Python https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.0.1/
