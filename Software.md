@@ -29,6 +29,7 @@
 
 # AI
  * Leaderboard LLM https://arena.ai/leaderboard/text
+ * Idea as a real working object https://github.com/wheresryan22/anatomy
    
 # Art
 * OpenGameArt https://opengameart.org/latest
