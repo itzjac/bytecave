@@ -21,6 +21,7 @@ This section only attempts to give you the very basics
  - [Game Programming in C++ Creating 3D Games, by Sanjay Madhav](https://www.amazon.com/Game-Programming-Creating-Games-Design/dp/0134597206)
  - [Game Engine Architecture, by Jason Gregory](https://www.amazon.com/Engine-Architecture-Third-Jason-Gregory/dp/1138035459)
  - [Foundations of Game Engine Development](https://www.amazon.com/Foundations-Game-Engine-Development-Mathematics/dp/0985811749)
+ - [Build real-time 2D and 3D games using C++ with practica Raylib by example](https://www.amazon.com/dp/1835889867)
 
 ## Game Development Rambling 
 
